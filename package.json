@@ -1,0 +1,22 @@
+{
+  "name": "schemaweight",
+  "version": "0.1.0",
+  "description": "Measure the token weight of MCP server tool schemas before they eat your context window.",
+  "bin": {
+    "schemaweight": "src/cli.js"
+  },
+  "type": "module",
+  "keywords": [
+    "mcp",
+    "tokens",
+    "schema",
+    "context",
+    "ai",
+    "agent"
+  ],
+  "author": "Prince Jain <princejain756@gmail.com>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
